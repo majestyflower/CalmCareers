@@ -1,0 +1,181 @@
+@font-face {
+    font-family: 'jua';
+    src: url('Jua/Jua-Regular.ttf') format('truetype');
+}
+
+/*■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■*/
+
+body {
+    font-family: 'jua';
+    background-color: rgb(180, 230, 230);
+    color: rgb(53, 41, 30);
+}
+
+header {
+    background-image: image-set('chocobar.jpg');
+    width: 85em;
+    height: 8em;
+    margin-left: 21em;
+
+    border: 7px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+    border-top-left-radius: 4em;
+    border-top-right-radius: 4em;
+
+}
+
+#headertitle {
+    margin: .6em;
+    background-color: rgb(255, 255, 255);
+    padding: .5em;
+
+    border: 10px;
+    border-style: double;
+    border-color: rgb(53, 41, 30);
+    border-radius: 4em;
+}
+
+aside {
+    width: 15.5em;
+    height: 40em;
+    float: left;
+    display: grid;
+    place-items: center;
+    background-image: image-set('stripe bg.jpg');
+
+    margin-left: 4em;
+
+    border: 7px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+    border-radius: 4em;
+
+}
+
+#navheader {
+    display: grid;
+    place-content: center;
+    color: rgb(53, 41, 30);
+    background-color: rgb(255, 255, 255);
+    font-size: 40px;
+    margin: 0%;
+    padding: 1em;
+
+    width:3.5em;
+    height: .5em;
+
+    border-radius: 4em;
+    border: 10px;
+    border-style: double;
+    border-color: rgb(53, 41, 30);
+    
+}
+#blink {
+    margin-left: 18em;
+}
+
+footer {
+    background-image: image-set('chocobar.jpg');
+
+    width: 85em;
+    height: 8em;
+    margin-left: 21em;
+
+    border: 7px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+    border-bottom-left-radius: 4em;
+    border-bottom-right-radius: 4em;
+}
+
+#footertitle {
+    margin: .6em;
+    background-color: rgb(255, 255, 255);
+    padding: .5em;
+
+    border: 10px;
+    border-style: double;
+    border-color: rgb(53, 41, 30);
+    border-radius: 4em;
+}
+
+/*■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■*/
+.mainbox {
+    display: grid;
+    place-items: center;
+    width: 85em;
+    height: 40em;
+    background-image: image-set("bg1.jpg");
+
+    margin-left: 21em;
+
+    border: 7px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+    border-bottom: 0px;
+    border-top: 0px;
+}
+
+main {
+    overflow: auto;
+    background-color: rgb(255, 255, 255);
+    height: 30em;
+    width: 75em;
+    padding: 1em;
+    margin: 1em;
+
+    border: 5px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+}
+
+hr {
+    border: 3px;
+    border-style: solid;
+    border-color: rgb(53, 41, 30);
+    border-radius: 1em;
+}
+
+p {
+    font-size: 25px;
+}
+
+.link {
+    font-size: 25px;
+    color: rgb(235, 55, 124);
+}
+
+.link:hover {
+    font-style: italic;
+    color: rgb(170, 23, 79);
+}
+
+
+/*■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■*/
+button {
+    width: 10em;
+    height: 3em;
+    font-family: 'jua';
+    font-size: 20px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(53, 41, 30);
+
+
+    border: 8px;
+    border-radius: 5em;
+    border-color: rgb(53, 41, 30);
+    border-style: double;
+
+}
+
+button:hover {
+    background-color: rgb(255, 255, 255);
+    font-style: italic;
+    text-decoration: underline;
+
+    border: 10px;
+    border-radius: 5em;
+    border-color: rgb(53, 41, 30);
+    border-style: double;
+}
